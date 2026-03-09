@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Crispello — Rooftop Vegetarian Café in Bidar</title>
+  <meta name="description" content="Cafe Crispello is a rooftop vegetarian café in Bidar, Karnataka offering pizza, burgers, pasta, mocktails, biryani and desserts with scenic open-air seating. 3.9★ rated, 7+ years in business.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-brand">Cafe <span>Crispello</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#location">Find Us</a></li>
+        <li><a href="tel:9986789784" class="nav-cta">Call Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Cafe Crispello rooftop ambiance at evening">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        Rooftop Café · Bidar
+      </div>
+
+      <h1>Cafe <em>Crispello</em></h1>
+
+      <p class="hero-subtitle">Bidar's beloved rooftop vegetarian café — where good food meets open skies, warm lights, and great company.</p>
+
+      <!-- PROOF PILLS — immediately visible -->
+      <div class="hero-proof">
+        <div class="proof-pill">
+          <svg viewBox="0 0 24 24" fill="#FFB300"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <span class="proof-value" data-count="3.9">3.9</span>
+          <span class="proof-label">Google Rating</span>
+        </div>
+        <div class="proof-pill">
+          <svg viewBox="0 0 24 24" fill="#FFB300"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          <span class="proof-value" data-count="531">531+</span>
+          <span class="proof-label">Reviews</span>
+        </div>
+        <div class="proof-pill">
+          <svg viewBox="0 0 24 24" fill="#FFB300"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+          <span class="proof-value">7+</span>
+          <span class="proof-label">Years</span>
+        </div>
+        <div class="proof-pill">
+          <svg viewBox="0 0 24 24" fill="#FFB300"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2zm-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z"/></svg>
+          <span class="proof-value">1.3K+</span>
+          <span class="proof-label">Followers</span>
+        </div>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="#location" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Visit the Café
+        </a>
+        <a href="https://www.zomato.com" target="_blank" rel="noopener" class="btn btn-outline">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 11V3H8v6H2v12h20V11h-6zm-6-6h4v14h-4V5zm-6 8h4v6H4v-6zm16 6h-4v-4h4v4z"/></svg>
+          Order Online
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-fade"></div>
+
+    <div class="scroll-indicator">
+      <div></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal-left">
+          <img src="images/food.png" alt="Vegetarian food spread at Cafe Crispello">
+          <div class="about-image-badge">
+            <svg viewBox="0 0 24 24" fill="#FFB300" width="16" height="16"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>
+            Pure Vegetarian
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <span class="section-label">About Us</span>
+          <h2 class="section-title">A rooftop spot Bidar loves</h2>
+          <p>Cafe Crispello has been a part of Bidar's food scene for over seven years. Perched on the 4th floor of Sapna Continental, the café offers open-air rooftop seating with views of the city skyline — a simple, relaxed setting for catching up with friends, celebrating small moments, or enjoying evening snacks.</p>
+          <p>The menu is entirely vegetarian, covering everything from pizzas and burgers to pasta, mocktails, biryani, and desserts. Whether you're here for a quick bite or a long evening, Crispello keeps things comfortable and familiar.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+              </div>
+              <span>Rooftop, open-air setting</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24"><path d="M8.1 13.34l2.83-2.83L3.91 3.5c-1.56 1.56-1.56 4.09 0 5.66l4.19 4.18zm6.78-1.81c1.53.71 3.68.21 5.27-1.38 1.91-1.91 2.28-4.65.81-6.12-1.46-1.46-4.2-1.1-6.12.81-1.59 1.59-2.09 3.74-1.38 5.27L3.7 19.87l1.41 1.41L12 14.41l6.88 6.88 1.41-1.41L13.41 13l1.47-1.47z"/></svg>
+              </div>
+              <span>100% vegetarian menu</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+              </div>
+              <span>7+ years serving Bidar</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <span>531+ public reviews</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="menu-header reveal">
+        <span class="section-label" style="justify-content: center;">Our Menu</span>
+        <h2 class="section-title">What's on the table</h2>
+        <p class="section-desc" style="margin-left: auto; margin-right: auto;">A fully vegetarian menu crafted for every mood — from cheesy comfort food to refreshing mocktails.</p>
+      </div>
+
+      <div class="menu-grid stagger-children">
+        <!-- Pizza & Burgers -->
+        <div class="menu-card">
+          <div class="menu-card-icon">
+            <svg viewBox="0 0 24 24" fill="#FF8F00"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+          </div>
+          <h3>Pizza & Burgers</h3>
+          <p>Cheesy, loaded, and always satisfying</p>
+          <ul class="menu-items-list">
+            <li>Classic Cheese Pizza</li>
+            <li>Schezwan Burger</li>
+            <li>Paneer Tikka Pizza</li>
+            <li>Aloo Tikki Burger</li>
+          </ul>
+        </div>
+
+        <!-- Sandwiches & Fries -->
+        <div class="menu-card">
+          <div class="menu-card-icon">
+            <svg viewBox="0 0 24 24" fill="#FF8F00"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>
+          </div>
+          <h3>Sandwiches & Fries</h3>
+          <p>Quick bites with bold flavors</p>
+          <ul class="menu-items-list">
+            <li>Chocolate Sandwich</li>
+            <li>Corn Cheese Sandwich</li>
+            <li>Shezwan Cheese Sandwich</li>
+            <li>Cheese Masala Fries</li>
+          </ul>
+        </div>
+
+        <!-- Pasta & Fast Food -->
+        <div class="menu-card">
+          <div class="menu-card-icon">
+            <svg viewBox="0 0 24 24" fill="#FF8F00"><path d="M18 3v2h-2V3H8v2H6V3H4v18h16V3h-2zM8 21H6v-2h2v2zm0-4H6v-2h2v2zm0-4H6V9h2v4zm6 8h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V9h2v4zm4 8h-4v-2h4v2zm0-4h-4v-2h4v2z"/></svg>
+          </div>
+          <h3>Pasta & Fast Food</h3>
+          <p>Creamy pastas and crispy snacks</p>
+          <ul class="menu-items-list">
+            <li>White Sauce Pasta</li>
+            <li>Cheese White Pasta</li>
+            <li>Honey Chilli Potato</li>
+            <li>Cheese French Fries</li>
+          </ul>
+        </div>
+
+        <!-- Mocktails & Beverages -->
+        <div class="menu-card">
+          <div class="menu-card-icon">
+            <svg viewBox="0 0 24 24" fill="#FF8F00"><path d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.9 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM7.5 18h9c.28 0 .5.22.5.5s-.22.5-.5.5h-9c-.28 0-.5-.22-.5-.5s.22-.5.5-.5zM6 20h12v2H6v-2z"/></svg>
+          </div>
+          <h3>Mocktails & Beverages</h3>
+          <p>Cool, colorful, and refreshing</p>
+          <ul class="menu-items-list">
+            <li>Virgin Mojito</li>
+            <li>Blue Ocean Mocktail</li>
+            <li>Cold Coffee</li>
+            <li>Dark Kick Milkshake</li>
+          </ul>
+        </div>
+
+        <!-- Biryani & Rice -->
+        <div class="menu-card">
+          <div class="menu-card-icon">
+            <svg viewBox="0 0 24 24" fill="#FF8F00"><path d="M8.1 13.34l2.83-2.83L3.91 3.5c-1.56 1.56-1.56 4.09 0 5.66l4.19 4.18zm6.78-1.81c1.53.71 3.68.21 5.27-1.38 1.91-1.91 2.28-4.65.81-6.12-1.46-1.46-4.2-1.1-6.12.81-1.59 1.59-2.09 3.74-1.38 5.27L3.7 19.87l1.41 1.41L12 14.41l6.88 6.88 1.41-1.41L13.41 13l1.47-1.47z"/></svg>
+          </div>
+          <h3>Biryani & Rice</h3>
+          <p>Hearty rice dishes, fully vegetarian</p>
+          <ul class="menu-items-list">
+            <li>Veg Biryani</li>
+            <li>Paneer Biryani</li>
+            <li>Dal Khichdi</li>
+            <li>Fried Rice</li>
+          </ul>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-card">
+          <div class="menu-card-icon">
+            <svg viewBox="0 0 24 24" fill="#FF8F00"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+          <h3>Desserts & Sweets</h3>
+          <p>The perfect way to end your evening</p>
+          <ul class="menu-items-list">
+            <li>Sizzling Brownie</li>
+            <li>Ice Cream Sundae</li>
+            <li>Chocolate Shake</li>
+            <li>Gulab Jamun</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="experience-grid">
+        <div class="experience-image reveal-left">
+          <img src="images/experience.png" alt="Rooftop evening ambiance at Cafe Crispello">
+        </div>
+        <div class="experience-features reveal-right">
+          <span class="section-label">The Experience</span>
+          <h2 class="section-title">Evenings above the city</h2>
+          <p class="section-desc">Four floors up, the noise fades. What's left is open sky, warm lights, and a place to slow down.</p>
+
+          <div class="exp-feature">
+            <div class="exp-feature-icon">
+              <svg viewBox="0 0 24 24" fill="#FFB300"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
+            </div>
+            <div>
+              <h4>Open-Air Rooftop</h4>
+              <p>Unobstructed sky views with a breezy, comfortable atmosphere — especially lovely after sundown.</p>
+            </div>
+          </div>
+
+          <div class="exp-feature">
+            <div class="exp-feature-icon">
+              <svg viewBox="0 0 24 24" fill="#FFB300"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-1 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8zm-5.5 9c-.83 0-1.5-.67-1.5-1.5S5.67 9 6.5 9 8 9.67 8 10.5 7.33 12 6.5 12zm3-4C8.67 8 8 7.33 8 6.5S8.67 5 9.5 5s1.5.67 1.5 1.5S10.33 8 9.5 8zm5 0c-.83 0-1.5-.67-1.5-1.5S13.67 5 14.5 5s1.5.67 1.5 1.5S15.33 8 14.5 8zm3 4c-.83 0-1.5-.67-1.5-1.5S16.67 9 17.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+            </div>
+            <div>
+              <h4>Warm Evening Vibes</h4>
+              <p>String lights, relaxed seating, and the golden hour glow — the kind of setting that makes evenings linger.</p>
+            </div>
+          </div>
+
+          <div class="exp-feature">
+            <div class="exp-feature-icon">
+              <svg viewBox="0 0 24 24" fill="#FFB300"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+            </div>
+            <div>
+              <h4>Made for Meetups</h4>
+              <p>A natural spot for friends, couples, and small groups — whether it's a casual hangout or an evening celebration.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services-header reveal">
+        <span class="section-label" style="justify-content: center;">What We Offer</span>
+        <h2 class="section-title">More than just food</h2>
+        <p class="section-desc" style="margin-left: auto; margin-right: auto;">From rooftop dining to celebration setups — everything to make your visit easy and memorable.</p>
+      </div>
+
+      <div class="services-grid stagger-children">
+        <div class="service-card">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" fill="#FF8F00"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
+          </div>
+          <h3>Rooftop Dine-In</h3>
+          <p>Open-air seating on the 4th floor with a scenic view of Bidar. Walk in, pick a table, and enjoy the breeze.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" fill="#FF8F00"><path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2zm6 16H6V8h2v2c0 .55.45 1 1 1s1-.45 1-1V8h4v2c0 .55.45 1 1 1s1-.45 1-1V8h2v12z"/></svg>
+          </div>
+          <h3>Order Online</h3>
+          <p>Available on Zomato for delivery. Browse the menu, order from home, and enjoy Crispello anywhere in Bidar.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 24 24" fill="#FF8F00"><path d="M12 6c1.11 0 2-.9 2-2 0-.38-.1-.73-.29-1.03L12 0l-1.71 2.97c-.19.3-.29.65-.29 1.03 0 1.1.9 2 2 2zm4.6 9.99l-1.07-1.07-1.08 1.07c-1.3 1.3-3.58 1.31-4.89 0l-1.07-1.07-1.09 1.07C6.1 17.29 4.55 17.92 3 17.92V20c1.55 0 3.1-.68 4.22-1.78l1.07-1.07 1.08 1.07c1.3 1.3 3.58 1.31 4.89 0l1.07-1.07 1.07 1.07c1.12 1.11 2.67 1.78 4.22 1.78v-2.08c-1.55 0-3.1-.64-4.4-1.93zm-9.4-2.93l1.07-1.07 1.08 1.07c1.3 1.3 3.58 1.31 4.89 0l1.07 1.07 1.07-1.07c.58-.58 1.29-1 2.05-1.21L18 6H6l.72 5.84c.77.22 1.48.63 2.05 1.22l.43.43z"/></svg>
+          </div>
+          <h3>Celebrations</h3>
+          <p>Birthday decorations, cake cutting, and small celebration setups on the rooftop. Just call ahead to arrange.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOCATION ===== -->
+  <section class="location" id="location">
+    <div class="container">
+      <div class="location-grid">
+        <div class="location-info reveal-left">
+          <span class="section-label">Find Us</span>
+          <h2 class="section-title" style="margin-bottom: 2rem;">Come say hello</h2>
+
+          <div class="location-address">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="#FF8F00" width="20" height="20"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Cafe Crispello
+            </h3>
+            <p>4th Floor, Sapna Continental<br>Udgir Road, Bidar, Karnataka 585401</p>
+            <div class="landmarks">
+              <div class="landmark-item">
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Above HDFC Bank</span>
+              </div>
+              <div class="landmark-item">
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Opposite Kamat Hotel</span>
+              </div>
+              <div class="landmark-item">
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Near Sitara Restaurant</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="tel:9986789784" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </div>
+            <div>
+              <div class="contact-detail">Call us to book or enquire</div>
+              <div class="contact-value">+91 99867 89784</div>
+            </div>
+          </a>
+
+          <a href="https://instagram.com/cafe_crispello" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2zm-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z"/></svg>
+            </div>
+            <div>
+              <div class="contact-detail">Follow us on Instagram</div>
+              <div class="contact-value">@cafe_crispello</div>
+            </div>
+          </a>
+
+          <div style="margin-top: 1.5rem;">
+            <a href="https://www.zomato.com" target="_blank" rel="noopener" class="btn btn-dark">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M16 11V3H8v6H2v12h20V11h-6zm-6-6h4v14h-4V5zm-6 8h4v6H4v-6zm16 6h-4v-4h4v4z"/></svg>
+              Order on Zomato
+            </a>
+          </div>
+        </div>
+
+        <div class="location-map reveal-right">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3786.123456789!2d77.52!3d17.91!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDU0JzM2LjAiTiA3N8KwMzEnMTIuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+            width="100%"
+            height="420"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Cafe Crispello location map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>Cafe <span>Crispello</span></h3>
+          <p>Bidar's rooftop vegetarian café — open skies, good food, and easy evenings since 2017.</p>
+          <div class="social-links">
+            <a href="https://instagram.com/cafe_crispello" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2zm-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://www.zomato.com" target="_blank" rel="noopener" class="social-link" aria-label="Zomato">
+              <svg viewBox="0 0 24 24"><path d="M16 11V3H8v6H2v12h20V11h-6zm-6-6h4v14h-4V5zm-6 8h4v6H4v-6zm16 6h-4v-4h4v4z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#location">Find Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <ul>
+            <li><a href="#">4th Floor, Sapna Continental</a></li>
+            <li><a href="#">Udgir Road, Bidar 585401</a></li>
+            <li><a href="tel:9986789784">+91 99867 89784</a></li>
+            <li><a href="https://instagram.com/cafe_crispello" target="_blank">@cafe_crispello</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Cafe Crispello. All rights reserved.</span>
+        <span>Rooftop Vegetarian Café · Bidar, Karnataka</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
